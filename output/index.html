@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Collaborative Pixel Canvas</title>
+    <link rel="stylesheet" href="/styles-a78885a3a4184cb7.css" integrity="sha384-+ALHrf2qvzRtm6MJOrrIZALZuIK2oaXpRNsBqv3SdJ4+xnkL/Gtyt+eobynJy2Fd"/>
+<link rel="modulepreload" href="/frontend-f4e0f273a947f3ce.js" crossorigin="anonymous" integrity="sha384-+JO+8ojozsqR364mAnSXytY+ima0/MGjQ8l4VcNBr7P+UgblmCg2DUgAxVP8kybG"><link rel="preload" href="/frontend-f4e0f273a947f3ce_bg.wasm" crossorigin="anonymous" integrity="sha384-3Op/dNGvFplRQ6l0gW6Q5MKvzJdcdZFr3VxFkn4N1besVhVRIV2plKwpMLxso9ux" as="fetch" type="application/wasm"></head>
+<body>
+    <div id="app"></div>
+
+<script type="module">
+import init, * as bindings from '/frontend-f4e0f273a947f3ce.js';
+const wasm = await init({ module_or_path: '/frontend-f4e0f273a947f3ce_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script></body>
+</html>
